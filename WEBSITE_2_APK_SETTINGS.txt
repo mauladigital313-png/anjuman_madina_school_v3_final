@@ -1,0 +1,30 @@
+=================================================================
+ANJUMAN MADINA ARABIC SCHOOL — WEBSITE 2 APK BUILDER GUIDE (v3)
+=================================================================
+
+RECOMMENDED METHOD: "Web URL" Mode
+-----------------------------------------------------------------
+1. Website Type chunein:  Web URL
+2. URL to Load:  (apna GitHub Pages ya Cloudflare Pages URL)
+   e.g. https://mauladigital313-png.github.io/<repo-name>/
+3. App Title:      Anjuman Haziri
+4. Package Name:   com.anjumanmadina.haziri2027
+5. Version Name:   3.0
+6. App Icon:       icons/icon-512.png (is ZIP ke andar shamil hai!)
+7. Orientation:    Portrait
+8. WebView Settings (jahan builder mein milein ON karein):
+   - JavaScript:                  Enabled / ON
+   - DOM Storage / LocalStorage:  Enabled / ON
+   - File Upload / File Picker:   Enabled / ON  (JSON Backup Restore)
+   - Download Support:            Enabled / ON  (PNG / CSV / JSON)
+   - External Links / Open Apps:  Enabled / ON  (WhatsApp & Call)
+   - Zoom / Pinch Zoom:           Disabled / OFF
+9. Build / Generate APK dabayein!
+
+NOTE:
+- Is app mein `js/apk-bridge.js` pehle se laga hai: Back button se
+  modal pehle band hota hai, PNG/CSV/JSON ke liye Share/Copy modal
+  milta hai, aur wa.me / tel: links smoothly open hote hain.
+- 5-6 ustad/ustaza ke phone par APK install karne se pehle `js/config.js`
+  mein DEFAULT_SHARED_SHEET_URL paste karke GitHub par upload karna
+  mat bhoolein!
